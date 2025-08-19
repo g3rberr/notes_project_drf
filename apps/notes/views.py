@@ -5,8 +5,8 @@ from rest_framework.response import responses
 from django.utils.decorators import method_decorator
 from django.views.decorators.cache import cache_page
 
-from notes.models import Note
-from notes.serializers import NoteSerializer, NoteCreateSerializer, NoteUpdateSerializer
+from .models import Note
+from .serializers import NoteSerializer, NoteCreateSerializer, NoteUpdateSerializer
 
 
 class NoteListCreateView(generics.ListCreateAPIView):
@@ -21,7 +21,7 @@ class NoteListCreateView(generics.ListCreateAPIView):
     
     def get(self, request, *args, **kwargs):
         # Обрабатывает GET запрос для получения списка заметок
-        return super().get(request *args, **kwargs)
+        return super().get(request, *args, **kwargs)
 
 class NoteDetailView(generics.RetrieveUpdateDestroyAPIView):
     queryset = Note.objects.all()
