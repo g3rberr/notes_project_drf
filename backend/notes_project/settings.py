@@ -151,8 +151,8 @@ if DEBUG:
     CORS_ALLOW_ALL_ORIGINS = True
 else:
     CORS_ALLOWED_ORIGINS = [ # Разрешенные источники
-        'http://localhost:3000',
-        'http://127.0.0.1:3000',
+        'http://localhost:5137',
+        'http://127.0.0.1:5137',
     ]
 
 SECURE_BROWSER_XSS_FILTER = True # Защита от XSS-атак
